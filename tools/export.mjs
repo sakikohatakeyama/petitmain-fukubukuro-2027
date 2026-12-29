@@ -16,6 +16,6 @@ await Promise.all([['boys','9564601'],['girls','9664601']].map(async([g,n])=>{
  const png=`${T}/${g}.png`;fs.writeFileSync(png,Buffer.from(p.data,'base64'));
  execFileSync('python3',['-c',`import sys
 from PIL import Image
-Image.open(sys.argv[1]).convert('RGB').crop((0,0,750,int(float(sys.argv[3])*2))).save(sys.argv[2],quality=93,subsampling=0)`,png,`${R}/納品画像/${n}_lp1.jpg`,String(Math.ceil(v.b[0][2]))]);
+Image.open(sys.argv[1]).convert('RGB').crop((0,0,750,int(float(sys.argv[3])*2))).save(sys.argv[2],quality=93,subsampling=0)`,png,`${R}/納品画像/${n}_lp1.jpg`,String(Math.ceil(v.b.at(-1)[1]+v.b.at(-1)[2]))]);
  console.log(g,'scrollWidth',v.w,'height',v.h);s.close()}));
 ch.kill();
