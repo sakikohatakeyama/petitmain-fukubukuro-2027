@@ -1,62 +1,39 @@
 *{margin:0;padding:0;box-sizing:border-box}
 :root{--red:#D93A12;--gold:#AD8353;--ink:#333}
-.boys{--bg:#E9F2F4}.girls{--bg:#F9EDF1}
+.boys{--bg:#58C0CB}.girls{--bg:#D8BAD2}
 body{background:#fff;color:var(--ink);font-family:"Noto Sans JP",sans-serif;font-weight:700;-webkit-text-size-adjust:100%}
 .page{max-width:430px;margin:0 auto;container-type:inline-size;overflow:hidden;background:#fff}
 i{font-style:normal}img,svg{display:block}svg{width:100%;height:auto}
 .sc{font-family:Pacifico,cursive;font-weight:400;color:#fff;-webkit-text-stroke:0.640cqw #444;paint-order:stroke fill;line-height:1.5}
-.price{text-align:center;padding:9.067cqw 0 10.667cqw;color:var(--gold)}
-.price h2{font-size:6.133cqw;line-height:1.5}
-.yen{display:flex;justify-content:center;align-items:flex-end;gap:1.600cqw;color:var(--red);margin:2.133cqw 0 3.200cqw}
-.yen span{font-size:5.867cqw;line-height:1.25;padding-bottom:2.667cqw}
-.yen b{font:700 31.467cqw/.92 "Barlow Condensed",sans-serif;letter-spacing:-.02em}
-.price p{font-size:4.267cqw;line-height:1.6}
-.band{background:var(--red);color:#fff;text-align:center;font-size:6.133cqw;line-height:1.3;padding:4.267cqw 0}
-.band i{font-size:4.267cqw;margin:0 2.400cqw;vertical-align:.1em}
-.band.g{background:var(--gold)}
-.all{background:var(--bg);padding:6.933cqw 0 5.867cqw}.all img{width:100%}
-.ls{list-style:none;padding:5.333cqw 5.600cqw 1.600cqw}
-.ls li{display:flex;align-items:baseline;gap:3.200cqw;font-size:4.800cqw;line-height:1.4;padding:2.133cqw 0;border-bottom:1px solid #ccc}
-.ls i{font:700 6.400cqw/1 "Barlow Condensed",sans-serif;color:var(--red);width:4.267cqw;text-align:center}
-.it{padding-top:11.733cqw}
-.ih{display:flex;align-items:center;gap:3.200cqw;padding:0 4.800cqw 1.600cqw;border-bottom:1px solid #999;margin-bottom:3.200cqw}
-.ih .sc{font-size:9.333cqw}
-.ih h3{font-size:4.800cqw;line-height:1.4}
-.it.r .ih{flex-direction:row-reverse}
-.fig{background:var(--bg)}
 svg text{font:700 14px "Noto Sans JP",sans-serif;fill:var(--ink)}
-.fig path{fill:none;stroke:#555;stroke-width:1.1}
-.fig circle{fill:var(--red);stroke:#fff;stroke-width:1.4}
-.fc,figcaption{display:flex;text-align:center;font-size:3.867cqw;line-height:1.5}
-.fc{background:var(--bg);padding-bottom:2.667cqw}
-.fc span,figcaption span{width:50%}
-.fig+.fc{margin-top:-1px;padding-top:2.133cqw}
-.off{display:grid;grid-template-columns:1fr 1fr;gap:2.133cqw;padding:2.133cqw 0 0}.off img{width:100%}
-.off img:first-child:nth-last-child(odd){grid-column:1/3}
-.tx{padding:4.800cqw 5.600cqw 0;font-weight:400;font-size:4.267cqw;line-height:1.8;color:#2b2b2b;line-break:strict;text-wrap:pretty}
-.tx h4{font-size:6.133cqw;line-height:1.4;color:var(--red);margin-bottom:1.600cqw;font-weight:700}
-.mt{font-size:3.600cqw;line-height:1.65;margin-top:2.133cqw;display:flex;gap:2.933cqw}
-.mt b,.care b{font-weight:700;flex:none;color:var(--gold)}
-.nb{white-space:nowrap}
-.look{padding:14.933cqw 0 10.667cqw;text-align:center}
-.look .sc{font-size:11.733cqw}
-.look h2{font-size:6.133cqw;line-height:1.4;margin-bottom:4.267cqw}
-.look figure{margin-bottom:5.867cqw}
-.pr{background:var(--bg);padding:5.333cqw 0 3.200cqw;display:flex;justify-content:center}
-figcaption{padding-top:2.400cqw}
-.un{font-weight:400;font-size:3.600cqw;line-height:1.7;color:#2b2b2b}
-.sz{padding:6.400cqw 4.800cqw 11.733cqw}
-.sz .big{font-size:4.800cqw;line-height:1.3}.sz .big i{font:700 11.733cqw/1 "Barlow Condensed",sans-serif;color:var(--gold);margin-right:1.067cqw}
-.tb{margin-top:6.400cqw}
-.tb h3{font-size:4.533cqw;line-height:1.3;margin-bottom:1.867cqw;display:flex;align-items:baseline;gap:2.133cqw}
-.tb h3 i{font:700 6.400cqw/1 "Barlow Condensed",sans-serif;color:var(--red)}
-.tb p{font-size:4.267cqw;font-weight:400}
-table{width:100%;border-collapse:collapse;table-layout:fixed;font:500 3.733cqw/1.2 Jost,"Noto Sans JP",sans-serif;text-align:center;color:#2b2b2b}
-table th:first-child{width:17.600cqw;text-align:left;padding-left:1.867cqw;font:700 3.467cqw/1.2 "Noto Sans JP",sans-serif}
+.fv{background:var(--bg)}
+.ph{position:relative;overflow:hidden;width:100%}
+.ph img{position:absolute;width:133.333cqw;max-width:none}
+/* 福袋に見立てた価格 */
+.bag{background:var(--red);color:#fff;text-align:center;padding-bottom:6.933cqw}
+.bag h2{font-size:6.133cqw;line-height:1.4;margin-top:2.667cqw}
+.yen{display:flex;justify-content:center;align-items:flex-end;gap:1.600cqw;margin-top:2.133cqw}
+.yen span{font-size:5.867cqw;line-height:1.25;padding-bottom:2.667cqw}
+.yen b{font:700 30.933cqw/.92 "Barlow Condensed",sans-serif;letter-spacing:-.02em}
+.hd{text-align:center;font-size:6.667cqw;line-height:1.4;padding:10.667cqw 0 5.333cqw}
+.hd .sc{display:block;font-size:10.133cqw}
+.cap{display:flex;padding:2.400cqw 0 0;text-align:center;font-size:3.333cqw;line-height:1.45}
+.cap span{width:25%}
+ol{list-style:none;padding:2.667cqw 5.333cqw 8.000cqw}
+li{display:flex;align-items:center;gap:3.733cqw;padding:3.467cqw 0;border-bottom:1px solid #D9CBB9}
+li i{font:700 11.200cqw/1 "Barlow Condensed",sans-serif;color:var(--red);width:5.867cqw;text-align:center;flex:none}
+li h3{font-size:4.933cqw;line-height:1.4}
+li p{font-weight:400;font-size:3.867cqw;line-height:1.55;color:#2b2b2b}
+.sz{padding:0 4.800cqw 11.733cqw}
+table{width:100%;border-collapse:collapse;table-layout:fixed;font:500 3.867cqw/1.2 Jost,"Noto Sans JP",sans-serif;text-align:center;color:#2b2b2b}
+table th:first-child{width:20.800cqw;text-align:left;padding-left:1.333cqw;font:700 3.333cqw/1.35 "Noto Sans JP",sans-serif}
 tr:first-child th{background:#F3ECE3;font-weight:500}
-td,th{padding:2.267cqw 0;border-bottom:1px solid #D9CBB9;white-space:nowrap}
-.note{background:var(--red);padding:6.933cqw 4.000cqw 4.800cqw}
-.note h2{color:#fff;text-align:center;font-size:5.600cqw;line-height:1.4;letter-spacing:.04em}
-.note div{background:#fff;border-radius:1.333cqw;margin-top:4.800cqw;padding:5.867cqw 5.333cqw 6.933cqw}
-.note h3{color:var(--red);text-align:center;font-size:5.067cqw;line-height:1.4;padding-bottom:3.200cqw;border-bottom:1.5px solid var(--red)}
-.note p{font-weight:400;font-size:4.000cqw;line-height:1.7;margin-top:3.733cqw;padding-left:1em;text-indent:-1em;color:#2b2b2b;line-break:strict}
+td,th{padding:2.133cqw 0;border-bottom:1px solid #D9CBB9;white-space:nowrap}
+.un{font-weight:400;font-size:3.600cqw;line-height:1.7;margin-top:2.667cqw;color:#2b2b2b}
+.mt{margin-top:5.867cqw;font-weight:400;font-size:3.600cqw;line-height:1.6;color:#2b2b2b}
+.mt p{display:flex;gap:2.667cqw;margin-top:1.867cqw}
+.mt b{width:36.267cqw;flex:none;color:var(--ink)}
+.note{background:var(--red);padding:6.400cqw 4.000cqw 4.800cqw}
+.note h2{color:#fff;text-align:center;font-size:5.600cqw;line-height:1.4}
+.note div{background:#fff;border-radius:1.333cqw;margin-top:4.267cqw;padding:2.133cqw 4.800cqw 5.867cqw}
+.note p{font-weight:400;font-size:4.000cqw;line-height:1.7;margin-top:3.200cqw;padding-left:1em;text-indent:-1em;color:#2b2b2b;line-break:strict}
