@@ -17,30 +17,40 @@ i{font:500 1em/1 Jost,sans-serif}
 .fuku{font-size:24.5cqw;white-space:nowrap;line-height:1;letter-spacing:.02em;margin-left:-1cqw}
 .set{font-size:6.4cqw;line-height:1;white-space:nowrap;padding-bottom:1.6cqw}
 .set i{font-size:19cqw;line-height:.8;margin-right:.5cqw}
-.items{padding:17cqw 0 0}
-.items h2{font-size:8.6cqw;line-height:1.2;padding:0 5.6cqw 5cqw}
-.items ol{list-style:none}
-.tile{display:flex;height:54cqw}
-.tile>*{width:50%}
-.tile.r{flex-direction:row-reverse}
-.ph{display:flex;justify-content:center;align-items:flex-end;overflow:hidden}
-.tile.up{height:41cqw}.tile.bag{height:49cqw}
-.up .ph{align-items:flex-start}
-.nm{display:flex;flex-direction:column;justify-content:center;padding-left:7cqw;font-size:6cqw;line-height:1.35}
-.nm i{font-size:21cqw;line-height:.95;margin-left:-.6cqw;margin-bottom:1.5cqw}
-.wide .ph{position:relative;height:56cqw;justify-content:space-evenly}
-.wide b.c3,.wide b.c4{position:absolute;top:0;bottom:0;left:0;width:50%}
-.wide b.c4{left:50%}
-.wide img{position:relative}
-.fc{display:flex;text-align:center;font-size:3.9cqw;line-height:1.4;padding:2.4cqw 0 0}
-.fc span{width:50%}
-.wide .nm{flex-direction:row;justify-content:flex-start;align-items:center;gap:3cqw;padding:3cqw 5.6cqw 0}
-.wide .nm i{margin:0}
-.tx{padding:5cqw 5.6cqw 12cqw;font-weight:400;font-size:4.2cqw;line-height:1.8;color:#2b2b2b;line-break:strict;text-wrap:pretty}
-.wide .tx{padding-top:3cqw}
+h2{font-weight:700;line-height:1.35}
+.lead{padding:15cqw 5.6cqw 6cqw}
+.lead h2{font-size:10.6cqw}
+.lead ol{list-style:none;margin-top:6cqw;border-top:2px solid var(--ink)}
+.lead li{display:flex;align-items:center;gap:4cqw;font-size:5cqw;line-height:1.3;padding:2.6cqw 0;border-bottom:1px solid var(--c1)}
+.lead li i{font-size:8.6cqw;width:7cqw;text-align:center}
+/* 商品1点ずつ */
+.it{padding-top:12cqw}
+.ih{display:flex;align-items:flex-end;gap:4cqw;padding:0 5.6cqw 5.5cqw}
+.ih>i{font-size:35cqw;line-height:.74;letter-spacing:-.03em;flex:none}
+.ih p{font-size:4.2cqw;line-height:1.4}
+.ih h2{font-size:7.4cqw;white-space:nowrap}
+svg{display:block;width:100%;height:auto}
+svg text{font:700 14px "Noto Sans JP",sans-serif;fill:var(--ink)}
+svg path{fill:none;stroke:var(--ink);stroke-width:1.2}
+svg circle{fill:var(--ink);stroke:#fff;stroke-width:1.4}
+.fc,figcaption{display:flex;text-align:center;font-size:3.9cqw;line-height:1.5;padding-top:2.4cqw}
+.fc span,figcaption span{width:50%}
+.off{display:grid;grid-template-columns:1fr 1fr;gap:2cqw;padding:5cqw 5.6cqw 0}
+.off img{width:100%}
+.off img:first-child:nth-last-child(odd){grid-column:1/3}
+.tx{padding:5cqw 5.6cqw 6cqw;font-weight:400;font-size:4.2cqw;line-height:1.8;color:#2b2b2b;line-break:strict;text-wrap:pretty}
 .mt{font-size:3.6cqw;line-height:1.65;margin-top:2.4cqw;display:flex;gap:3cqw}
 .mt b,.care b{color:var(--ink);font-weight:700;flex:none}
-.size{padding:4cqw 5.6cqw 15cqw}
+/* 着まわし */
+.look{padding-top:14cqw}
+.look h2{font-size:9.4cqw;padding:0 5.6cqw 6cqw}
+.look figure{margin-bottom:7cqw}
+.pr{position:relative;display:flex;justify-content:center;padding-top:7cqw;padding-bottom:4cqw}
+.pr b{position:absolute;top:0;bottom:0;left:0;width:50%}
+.pr b+b{left:50%}
+.pr img{position:relative}
+.look .un{padding:0 5.6cqw}
+.size{padding:16cqw 5.6cqw 15cqw}
 .size h2{font-size:8.6cqw;line-height:1.2}
 .sz{font-size:4.4cqw;line-height:1.4;margin-top:3cqw}
 .sz i{font-size:8cqw;margin-right:1cqw}

@@ -1,5 +1,5 @@
 # サムネから切り抜き（白ふちなし）。マスクは mask.swift で作成。座標は750x500の切り出しを2倍した1500x1000
-import os,cv2,numpy as np
+import json,os,cv2,numpy as np
 from PIL import Image
 R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 def box(a,b,c,d): return [(a,b),(c,b),(c,d),(a,d)]
@@ -39,6 +39,7 @@ def cut(im,m):
     fill=cv2.GaussianBlur(lut[lab],(0,0),2); rgb=np.where((core>0)[...,None],im,fill)
     return np.dstack([rgb,cv2.GaussianBlur(m,(0,0),2.2)])
 def small(q,s): return Image.fromarray(q).convert('RGBa').resize((round(q.shape[1]/4*s),round(q.shape[0]/4*s)),Image.LANCZOS).convert('RGBA')
+META={}
 for g,(n,ks) in K.items():
     im=np.asarray(Image.open(f'{R}/src/{n}_s1.jpg').convert('RGB').crop((130,380,880,880)).resize((3000,2000),Image.LANCZOS))
     m=clean(im,np.asarray(Image.open(f'{R}/src/{n}_mask.png').convert('L')),g)
@@ -52,4 +53,11 @@ for g,(n,ks) in K.items():
     for p,dx in ks: W.alpha_composite(small(part(p),1).crop((max(0,-dx),0,750-max(0,dx),500)),(max(0,dx),0))
     bb=W.getbbox(); W.crop((0,bb[1],750,bb[3])).save(f'{R}/images/{g}_kids.png'); print(g,bb)
     for k,p in S[g].items():
-        o=part(p); ys,xs=np.where(o[...,3]>40); i=small(o[ys.min():ys.max()+1,xs.min():xs.max()+1],1.3); i.save(f'{R}/images/{g}_c_{k}.png'); print(k,i.size)
+        o=part(p); ys,xs=np.where(o[...,3]>40); i=small(o[ys.min():ys.max()+1,xs.min():xs.max()+1],1.5); i.save(f'{R}/images/{g}_c_{k}.png')
+        META[f'{g}_{k}']=[int(v)//2 for v in (xs.min(),ys.min(),xs.max(),ys.max())]   # 1500x1000の座標
+    parts=[(part(p),dx) for p,dx in ks]
+    for r,ii in ((1,(0,1)),(2,(2,3) if len(parts)>3 else (2,))):   # 着まわし：2人ずつ
+        W=np.zeros_like(full)
+        for q,_ in (parts[i] for i in ii): W=np.where(q[...,3:]>W[...,3:],q,W)
+        ys,xs=np.where(W[...,3]>40); small(W[ys.min():ys.max()+1,xs.min():xs.max()+1],1.4).save(f'{R}/images/{g}_pair{r}.png')
+json.dump(META,open(f'{R}/tools/meta.json','w'))

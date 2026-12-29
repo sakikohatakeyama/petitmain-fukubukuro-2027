@@ -14,8 +14,11 @@ await Promise.all([['boys','9564601'],['girls','9664601']].map(async([g,n])=>{
  const v=(await c('Runtime.evaluate',{awaitPromise:true,returnByValue:true,expression:`document.fonts.ready.then(()=>(document.querySelectorAll('.blk').forEach(e=>e.style.minHeight=Math.ceil(e.getBoundingClientRect().height)+'px'),{w:document.documentElement.scrollWidth,h:document.documentElement.scrollHeight,b:[...document.querySelectorAll('.blk')].map(e=>{const r=e.getBoundingClientRect();return[e.id,r.top,r.height]})}))`})).result.value;
  const p=await c('Page.captureScreenshot',{format:'png',captureBeyondViewport:true,clip:{x:0,y:0,width:375,height:v.h,scale:1}});
  const png=`${T}/${g}.png`;fs.writeFileSync(png,Buffer.from(p.data,'base64'));
- execFileSync('python3',['-c',`import sys
+ const dir=`${R}/納品画像/${n}_ブロック`;fs.mkdirSync(dir,{recursive:true});
+ execFileSync('python3',['-c',`import sys,json
 from PIL import Image
-Image.open(sys.argv[1]).convert('RGB').crop((0,0,750,int(float(sys.argv[3])*2))).save(sys.argv[2],quality=93,subsampling=0)`,png,`${R}/納品画像/${n}_lp1.jpg`,String(Math.ceil(v.b.at(-1)[1]+v.b.at(-1)[2]))]);
+im=Image.open(sys.argv[1]).convert('RGB');b=json.loads(sys.argv[2]);e=[round(x[1]*2) for x in b]+[round((b[-1][1]+b[-1][2])*2)]
+im.crop((0,0,750,e[-1])).save(sys.argv[3],quality=92,subsampling=0)
+for i,x in enumerate(b): im.crop((0,e[i],750,e[i+1])).save(f'{sys.argv[4]}/{i+1:02d}_{x[0]}.jpg',quality=92,subsampling=0)`,png,JSON.stringify(v.b),`${R}/納品画像/${n}_lp1.jpg`,dir]);
  console.log(g,'scrollWidth',v.w,'height',v.h);s.close()}));
 ch.kill();
