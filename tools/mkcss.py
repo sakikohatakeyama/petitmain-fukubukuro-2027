@@ -7,7 +7,6 @@ c='''*{margin:0;padding:0;box-sizing:border-box}
 body{background:#fff;color:var(--ink);font-family:"Noto Sans JP",sans-serif;font-weight:700;-webkit-text-size-adjust:100%}
 .page{max-width:430px;margin:0 auto;container-type:inline-size;overflow:hidden;background:#fff}
 i{font-style:normal}img,svg{display:block}svg{width:100%;height:auto}
-.sc{font-family:Pacifico,cursive;font-weight:400;color:#fff;-webkit-text-stroke:2.4u #444;paint-order:stroke fill;line-height:1.5}
 svg text{font:700 14px "Noto Sans JP",sans-serif;fill:var(--ink)}
 .fv{background:var(--bg)}
 .ph{position:relative;overflow:hidden;width:100%}
@@ -18,14 +17,13 @@ svg text{font:700 14px "Noto Sans JP",sans-serif;fill:var(--ink)}
 .price h2{font-size:23u;line-height:1.4}
 .yen{display:flex;justify-content:center;align-items:flex-end;gap:6u;margin-top:8u}
 .yen span{font-size:22u;line-height:1.25;padding-bottom:10u}
-.yen b{font:700 116u/.92 "Barlow Condensed",sans-serif;letter-spacing:-.02em}
+.yen b{font:500 98u/.95 Jost,sans-serif;letter-spacing:-.03em}
 .hd{text-align:center;font-size:25u;line-height:1.4;padding:40u 0 20u}
-.hd .sc{display:block;font-size:38u}
 .cap{display:flex;padding:9u 0 0;text-align:center;font-size:12.5u;line-height:1.45}
 .cap span{width:25%}
 ol{list-style:none;padding:10u 20u 20u}
 li{display:flex;align-items:center;gap:14u;padding:13u 0;border-bottom:1px solid #D9CBB9}
-li i{font:700 42u/1 "Barlow Condensed",sans-serif;color:var(--red);width:22u;text-align:center;flex:none}
+li i{font:500 38u/1 Jost,sans-serif;color:var(--red);width:22u;text-align:center;flex:none}
 li h3{font-size:18.5u;line-height:1.4}
 li p{font-weight:400;font-size:14.5u;line-height:1.55;color:#2b2b2b}
 ul{list-style:none;padding:0 20u 8u}
