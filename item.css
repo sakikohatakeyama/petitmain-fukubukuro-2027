@@ -1,89 +1,15 @@
-@font-face{font-family:LS;src:url(fonts/LINESeedJP_TTF_Rg.ttf);font-weight:400}
-@font-face{font-family:LS;src:url(fonts/LINESeedJP_TTF_Bd.ttf);font-weight:700}
-@font-face{font-family:LS;src:url(fonts/LINESeedJP_TTF_Eb.ttf);font-weight:800}
 *{box-sizing:border-box;margin:0;padding:0}
-.boys{--c:#58C0CB;--pale:#E6F5F6;--ink:#22324A;--ac:#22324A;--hd:#fff;--g1:rgba(88,192,203,.42)}
-.girls{--c:#D8BAD2;--pale:#F7EFF5;--ink:#4A2338;--ac:#9C2742;--hd:#9C2742;--g1:rgba(150,172,218,.42)}
-body{font:400 16px/1.8 LS,"Hiragino Sans",sans-serif;color:var(--ink);-webkit-text-size-adjust:100%;font-feature-settings:"palt";word-break:auto-phrase;
- background-color:#fff;background-image:linear-gradient(90deg,var(--g1) 50%,transparent 50%),linear-gradient(var(--g1) 50%,transparent 50%);background-size:24px 24px}
-img{display:block;width:100%}
-.page{width:100%;max-width:480px;margin:0 auto;background:#fff}
-h1,h2,h3{font-weight:800;line-height:1.35}
-small{font-size:12.5px;line-height:1.65}
-
-/* FV */
-.fv{padding:14px;background-color:#fff;background-image:inherit;text-align:center;
- background-image:linear-gradient(90deg,var(--g1) 50%,transparent 50%),linear-gradient(var(--g1) 50%,transparent 50%);background-size:14px 14px}
-.fv .in{background:var(--c);padding:30px 0 0}
-.fv .brand{font-size:19px;font-weight:700;letter-spacing:.06em;line-height:1.3}
-.fv h1{color:var(--hd);font-size:92px;line-height:1.08;letter-spacing:.02em;margin:4px 0 6px}
-.fv h1 span{display:block;font-size:40px;line-height:1;letter-spacing:.06em;font-weight:700}
-.fv .who{font-size:22px;font-weight:800;line-height:1.4}
-.fv .kids{margin-top:14px}
-.fv .price{background:#fff;padding:16px 8px 18px}
-
-.price .n{font-weight:800;color:var(--ac);font-size:62px;line-height:1.05;letter-spacing:-.01em;padding-bottom:7px}
-.price .n i{font-style:normal;font-size:26px;margin-left:2px}
-.price .t{font-weight:700;font-size:16px;line-height:1.5}
-.price small{display:block}
-
-/* 中身一覧 */
-.all{padding:52px 16px 48px;text-align:center}
-.all h2{font-size:27px}
-.all h2 b{font-size:62px;line-height:1;color:var(--ac);font-weight:800;margin-right:2px}
-.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 10px;margin-top:24px;text-align:left}
-.grid figure:first-child{grid-column:1/3}
-.grid .ph{background:var(--c);height:196px;overflow:hidden}
-.grid figure:first-child .ph{height:auto}
-.grid .ph img{height:100%;object-fit:cover;object-position:50% var(--y,30%)}
-.grid figcaption{display:flex;gap:8px;align-items:baseline;font-weight:700;font-size:15px;line-height:1.45;margin-top:8px}
-.grid figcaption b{font-size:22px;line-height:1;color:var(--ac);font-weight:800}
-
-/* 1点ずつ */
-.item{padding:0 0 46px}
-.item .top{background:var(--c);position:relative;display:flex;align-items:flex-end;overflow:hidden}
-.item .top .pic{width:56%;flex:none}
-.item .top .ttl{flex:1;align-self:center;padding:18px 8px 18px 16px}
-.item.rev .top{flex-direction:row-reverse}
-.item.wide .top{display:block}
-.item.wide .pic{width:100%}
-.item.wide .ttl{padding:26px 20px 14px;display:flex;gap:14px;align-items:center}
-.item .no{font-size:68px;font-weight:800;line-height:1;color:var(--hd);display:block}
-.item h3{font-size:21px;margin-top:8px}
-.item.wide h3{font-size:25px;margin:0}
-.item .faces{display:flex;text-align:center;font-weight:700;font-size:15px;background:var(--pale);line-height:1.4}
-.item .faces span{flex:1;padding:10px 4px}
-.item .txt{padding:24px 20px 0}
-.item .lead{font-size:21px;font-weight:800;line-height:1.5;color:var(--ac);margin-bottom:8px}
-.item ul{list-style:none;margin-top:16px;border-top:1px solid var(--c)}
-.item li{border-bottom:1px solid var(--c);padding:9px 2px;font-weight:700;font-size:15px;line-height:1.55}
-
-/* 着まわし */
-.look{background:var(--pale);padding:50px 16px 48px}
-.look h2,.size h2,.buy h2,.note h2{font-size:27px;text-align:center}
-.look figure{margin-top:24px;background:var(--c)}
-.look figure img{padding-top:10px}
-.look figcaption{display:flex;background:#fff;font-size:14.5px;font-weight:700;line-height:1.55;text-align:center}
-.look figcaption span{flex:1;padding:11px 2px}
-.look p{margin-top:22px}
-
-/* サイズ */
-.size{padding:50px 16px 46px}
-.size table{width:100%;border-collapse:collapse;margin:22px 0 12px;text-align:center;table-layout:fixed}
-.size td{border:1px solid var(--c);font-weight:800;font-size:30px;line-height:1.2;padding:14px 0}
-.size td i{font-style:normal;font-size:14px;font-weight:700;margin-left:2px}
-
-/* 価格 */
-.buy{background:var(--c);padding:46px 16px 44px;text-align:center}
-.buy .list{font-weight:700;font-size:16px;line-height:1.8;margin:14px 0 20px}
-.buy .price{background:#fff;padding:22px 8px}
-.note{padding:46px 20px 44px}
-.note h2{font-size:21px;text-align:left;margin-bottom:12px}
-.note h3{font-size:16px;margin:20px 0 6px}
-.note p,.note li{font-size:14px;line-height:1.8}
-.note ul{padding-left:1.2em}
-.sib{display:block;background:var(--c);color:var(--ink);text-decoration:none}
-.sib .w{display:flex;align-items:center;gap:14px;padding:16px 16px 0}
-.sib img{width:128px;flex:none}
-.sib b{font-size:20px;line-height:1.45;font-weight:800}
-.sib span{display:block;font-size:15px;font-weight:700;text-decoration:underline;text-underline-offset:4px;margin-top:4px}
+.boys{--c:#58C0CB;--ink:#22324A;--hd:#fff}
+.girls{--c:#D8BAD2;--ink:#4A2338;--hd:#9C2742}
+body{background:#fff;color:var(--ink);font-family:"Noto Sans JP","Hiragino Sans",sans-serif;-webkit-text-size-adjust:100%}
+/* 写真は元の大きさ（横730px＝365px×2）より大きくしない */
+.fv{max-width:430px;margin:0 auto;background:var(--c);padding-top:34px;overflow:hidden}
+.tx{padding:0 24px}
+.brand{font:500 25px/1 Jost,sans-serif;letter-spacing:.04em}
+h1{color:var(--hd);margin-top:16px}
+h1 span{display:block;font:500 min(37.6vw,162px)/.86 Jost,sans-serif;letter-spacing:-.02em;margin-left:-6px;white-space:nowrap}
+.row{display:flex;justify-content:space-between;align-items:flex-end;margin-top:20px}
+.fuku{color:var(--hd);font-size:76px;line-height:1;font-weight:700;letter-spacing:.02em;margin-left:-4px}
+.set{text-align:right;font-weight:700;font-size:22px;line-height:1.35}
+.set i{font:500 25px/1.2 Jost,sans-serif;display:block;letter-spacing:.04em}
+.fv img{display:block;width:365px;max-width:97.4%;margin:26px auto 0}
