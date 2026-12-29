@@ -7,11 +7,16 @@ F='<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconn
 X=128   # 元画像1000pxのうち、横128〜878pxを等倍(750px)で見せる
 def ph(g,y0,y1,alt):
     return f'<div class="ph" style="height:{(y1-y0)/7.5:.2f}cqw"><img src="images/{N[g]}_s1.jpg" alt="{alt}" style="left:{-X/7.5:.2f}cqw;top:{-y0/7.5:.2f}cqw"></div>'
-S={'boys':['裏返して2通りに着られる、中わた入り','裾のチェックで重ね着風。背中にもプリント','胸元に飛行機・車・船の刺しゅう','ウエスト総ゴムで動きやすい','アウターとおそろいのチェック柄'],
- 'girls':['裏返して2通りに着られる、中わた入り','「MERCI」の刺しゅうと肩フリル','お花といちご柄の重ね着風','デニム見えで、ウエストはゴム調整つき','アウターとおそろいのチェック柄']}
+def one(g,x,y,alt,w=205,v=160):   # 1人分だけ見える正方形の枠（v＝375px幅での表示サイズ）
+    k=v/w/3.75
+    return f'<div class="ph one"><img src="images/{N[g]}_s1.jpg" alt="{alt}" style="width:{1000*k:.2f}cqw;left:{-x*k:.2f}cqw;top:{-y*k:.2f}cqw"></div>'
+ONE={'boys':((127,668),(662,652)),'girls':((122,672),(492,628))}
+S={'boys':['裏返して2通りに着られる、中わた入り','裾のチェックで重ね着風。背中にもプリント','胸元に飛行機・車・船の刺しゅう','ウエスト総ゴムで<br>動きやすい','アウターとおそろいの<br>チェック柄'],
+ 'girls':['裏返して2通りに着られる、中わた入り','「MERCI」の刺しゅうと肩フリル','お花といちご柄の重ね着風','デニム見えで、<br>ウエストは<br>ゴム調整つき','アウターとおそろいの<br>チェック柄']}
 for g,d in D.items():
     who=d['who']; it=d['items']; n=[x[1].replace('<br>','') for x in it]; b=g=='boys'
     li=lambda i:f'<li><i>{i+1}</i><div><h3>{n[i]}</h3><p>{S[g][i]}</p></div></li>'
+    big=lambda i,j:f'<li>{one(g,*ONE[g][j],n[i]+"の着用写真")}<div><i>{i+1}</i><h3>{n[i]}</h3><p>{S[g][i]}</p></div></li>'
     cap=[n[1],n[2],'アウター<br>チェックの面','アウター<br>'+('ネイビーの面' if b else 'キルトの面')]
     row=lambda h,v:f'<tr><th>{h}</th>'+''.join(f'<td>{c}</td>' for c in v.split())+'</tr>'
     P=it[3][5]
@@ -26,10 +31,8 @@ for g,d in D.items():
 <text x="14" y="50" style="font:400 31px Pacifico,cursive;fill:#fff;stroke:#444;stroke-width:2.6;paint-order:stroke">special!</text>
 <text x="187.5" y="136" text-anchor="middle" style="{tx}">petit main 2027</text><text x="187.5" y="158" text-anchor="middle" style="{tx};font-size:14px">80-130cm</text>
 <text x="187.5" y="205" text-anchor="middle" style="font-size:38px;letter-spacing:.03em">{who}福袋</text></svg>{ph(g,376,882,f"{who}の福袋5点を着まわしたモデル写真")}</section>
-<section class="bag blk" id="price"><svg viewBox="0 0 375 128" aria-hidden="true"><path d="M0 0H375V13H0Z" fill="#B82C09"/><circle cx="187.5" cy="66" r="42" fill="#fff"/><circle cx="187.5" cy="66" r="37.5" fill="none" stroke="#C9A25E" stroke-width="1.5"/><text x="187.5" y="85" text-anchor="middle" style="font-size:52px;fill:#D93A12">福</text>
-<path id="r" d="M92 28C92 152 283 152 283 28" fill="none" stroke="#A67C35" stroke-width="7" stroke-linecap="round"/><path d="M92 28C92 152 283 152 283 28" fill="none" stroke="#EACB8C" stroke-width="5" stroke-linecap="round" stroke-dasharray="4 7"/><circle cx="92" cy="26" r="6.5" fill="#F3DDAE"/><circle cx="283" cy="26" r="6.5" fill="#F3DDAE"/></svg>
-<h2>中身が見える、5点セット！</h2><div class="yen"><span>送料<br>無料</span><b>5,980</b><span>円</span></div></section>
+<section class="price blk" id="price"><h2>中身が見える、5点セット福袋</h2><div class="yen"><span>送料<br>無料</span><b>5,980</b><span>円</span></div></section>
 <section class="blk" id="set"><h2 class="hd"><span class="sc">5 items</span>セット内容</h2>{ph(g,384,(690 if b else 700),"トップスとアウター")}<div class="cap">{"".join(f"<span>{c}</span>" for c in cap)}</div><ol>{li(0)}{li(1)}{li(2)}</ol>
-{ph(g,(640 if b else 632),876,"パンツとナップサック")}<ol>{li(3)}{li(4)}</ol></section>
+<ul>{big(3,0)}{big(4,1)}</ul></section>
 <section class="sz blk" id="size"><h2 class="hd"><span class="sc">size</span>サイズ・素材</h2>{t}<p class="un">単位はcm。ナップサックは縦39×横35cmです。<br>{d["model"]}</p><div class="mt">{mt}</div></section>
-<section class="note blk" id="note"><h2>ご購入前にご確認ください</h2><div><p>●数量限定です。なくなり次第、販売を終了します。</p><p>●お客様のご都合による交換・返品は、原則としてお受けしていません。</p><p>●靴{"・ヘアアクセサリー" if not b else ""}など、写真の小物は含まれません。</p></div></section></main></body></html>''')
+<section class="note blk" id="note"><h2>ご購入前にご確認ください</h2><div><p>・数量限定です。なくなり次第、販売を終了します。</p><p>・お客様のご都合による交換・返品は、原則としてお受けしていません。</p><p>・靴{"・ヘアアクセサリー" if not b else ""}など、写真の小物は含まれません。</p></div></section></main></body></html>''')

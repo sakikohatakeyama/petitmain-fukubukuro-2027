@@ -9,21 +9,26 @@ svg text{font:700 14px "Noto Sans JP",sans-serif;fill:var(--ink)}
 .fv{background:var(--bg)}
 .ph{position:relative;overflow:hidden;width:100%}
 .ph img{position:absolute;width:133.333cqw;max-width:none}
-/* 福袋に見立てた価格 */
-.bag{background:var(--red);color:#fff;text-align:center;padding-bottom:6.933cqw}
-.bag h2{font-size:6.133cqw;line-height:1.4;margin-top:2.667cqw}
-.yen{display:flex;justify-content:center;align-items:flex-end;gap:1.600cqw;margin-top:2.133cqw}
+
+.one{width:42.667cqw;height:42.667cqw;flex:none}
+.price{text-align:center;padding:11.200cqw 0 5.333cqw;color:var(--red)}
+.price h2{font-size:6.400cqw;line-height:1.4;color:var(--ink)}
+.yen{display:flex;justify-content:center;align-items:flex-end;gap:1.867cqw;margin-top:4.267cqw}
 .yen span{font-size:5.867cqw;line-height:1.25;padding-bottom:2.667cqw}
-.yen b{font:700 30.933cqw/.92 "Barlow Condensed",sans-serif;letter-spacing:-.02em}
+.yen b{font:700 34.133cqw/.9 "Barlow Condensed",sans-serif;letter-spacing:-.02em}
 .hd{text-align:center;font-size:6.667cqw;line-height:1.4;padding:10.667cqw 0 5.333cqw}
 .hd .sc{display:block;font-size:10.133cqw}
 .cap{display:flex;padding:2.400cqw 0 0;text-align:center;font-size:3.333cqw;line-height:1.45}
 .cap span{width:25%}
-ol{list-style:none;padding:2.667cqw 5.333cqw 8.000cqw}
+ol{list-style:none;padding:2.667cqw 5.333cqw 5.333cqw}
 li{display:flex;align-items:center;gap:3.733cqw;padding:3.467cqw 0;border-bottom:1px solid #D9CBB9}
 li i{font:700 11.200cqw/1 "Barlow Condensed",sans-serif;color:var(--red);width:5.867cqw;text-align:center;flex:none}
 li h3{font-size:4.933cqw;line-height:1.4}
 li p{font-weight:400;font-size:3.867cqw;line-height:1.55;color:#2b2b2b}
+ul{list-style:none;padding:0 5.333cqw 2.133cqw}
+ul li{gap:4.800cqw;padding:0 0 3.733cqw;border:0}
+ul li:nth-child(2){flex-direction:row-reverse;justify-content:space-between}
+ul li i{display:block;width:auto;text-align:left;margin-bottom:1.067cqw}
 .sz{padding:0 4.800cqw 11.733cqw}
 table{width:100%;border-collapse:collapse;table-layout:fixed;font:500 3.867cqw/1.2 Jost,"Noto Sans JP",sans-serif;text-align:center;color:#2b2b2b}
 table th:first-child{width:20.800cqw;text-align:left;padding-left:1.333cqw;font:700 3.333cqw/1.35 "Noto Sans JP",sans-serif}
@@ -33,7 +38,6 @@ td,th{padding:2.133cqw 0;border-bottom:1px solid #D9CBB9;white-space:nowrap}
 .mt{margin-top:5.867cqw;font-weight:400;font-size:3.600cqw;line-height:1.6;color:#2b2b2b}
 .mt p{display:flex;gap:2.667cqw;margin-top:1.867cqw}
 .mt b{width:36.267cqw;flex:none;color:var(--ink)}
-.note{background:var(--red);padding:6.400cqw 4.000cqw 4.800cqw}
-.note h2{color:#fff;text-align:center;font-size:5.600cqw;line-height:1.4}
-.note div{background:#fff;border-radius:1.333cqw;margin-top:4.267cqw;padding:2.133cqw 4.800cqw 5.867cqw}
-.note p{font-weight:400;font-size:4.000cqw;line-height:1.7;margin-top:3.200cqw;padding-left:1em;text-indent:-1em;color:#2b2b2b;line-break:strict}
+.note{padding:0 5.333cqw 12.800cqw}
+.note h2{font-size:5.067cqw;line-height:1.4;padding-top:5.867cqw;border-top:2px solid var(--ink)}
+.note p{font-weight:400;font-size:4.000cqw;line-height:1.7;margin-top:2.400cqw;padding-left:1em;text-indent:-1em;color:#2b2b2b;line-break:strict}
