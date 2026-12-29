@@ -18,6 +18,7 @@ svg text{font:700 14px "Noto Sans JP",sans-serif;fill:var(--ink)}
 .yen{display:flex;justify-content:center;align-items:flex-end;gap:6u;margin-top:8u}
 .yen span{font-size:22u;line-height:1.25;padding-bottom:10u}
 .yen b{font:500 98u/.95 Jost,sans-serif;letter-spacing:-.03em}
+#set{background:#F6F0E6;padding-bottom:22u}
 .hd{text-align:center;font-size:25u;line-height:1.4;padding:40u 0 20u}
 .cap{display:flex;padding:9u 0 0;text-align:center;font-size:12.5u;line-height:1.45}
 .cap span{width:25%}
