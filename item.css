@@ -1,22 +1,39 @@
 *{box-sizing:border-box;margin:0;padding:0}
-.boys{--c:#58C0CB;--ink:#22324A;--hd:#fff}
-.girls{--c:#D8BAD2;--ink:#4A2338;--hd:#9C2742}
-body{background:#fff;color:var(--ink);font-family:"Noto Sans JP","Hiragino Sans",sans-serif;-webkit-text-size-adjust:100%}
-img{display:block;max-width:100%;height:auto}
-.page{max-width:430px;margin:0 auto;background:var(--c)}
-.fv{padding:34px 24px 0}
-.brand{font:500 25px/1 Jost,sans-serif;letter-spacing:.04em}
-h1{color:var(--hd);font:500 min(37.6vw,162px)/.86 Jost,sans-serif;letter-spacing:-.02em;margin:16px 0 0 -6px;white-space:nowrap}
-.row{display:flex;justify-content:space-between;align-items:flex-end;margin-top:20px}
-.fuku{color:var(--hd);font-size:76px;line-height:1;font-weight:700;letter-spacing:.02em;margin-left:-4px}
-.set{text-align:right;font-weight:700;font-size:22px;line-height:1.35}
-.set i{font:500 25px/1.2 Jost,sans-serif;display:block;letter-spacing:.04em}
-.kids{margin:26px -20px 0;display:flex;justify-content:center}
-/* セット内容：見出し＋5点で2列×3段 */
-.items{padding:52px 16px 48px;display:grid;grid-template-columns:1fr 1fr;gap:34px 8px}
-.items h2{font-size:42px;line-height:1.25;font-weight:700;color:var(--hd);align-self:center;padding-left:8px}
-.items ol{display:contents;list-style:none}
-.items li{display:flex;flex-direction:column;justify-content:flex-end}
-.items li div{display:flex;justify-content:center}
-.items li p{display:flex;align-items:center;justify-content:center;gap:9px;font-size:17px;font-weight:700;line-height:1.3;margin-top:12px;min-height:45px}
-.items i{font:500 34px/1 Jost,sans-serif}
+/* 色は福袋の服と刺しゅうの色から */
+.boys{--ink:#22324A;--c1:#58C0CB;--c2:#EE8A72;--c3:#F7E3AE;--c4:#CBE9E6}
+.girls{--ink:#8E2440;--c1:#D8BAD2;--c2:#BCCDF0;--c3:#F9E6BF;--c4:#F2B3B0}
+.c1{background:var(--c1)}.c2{background:var(--c2)}.c3{background:var(--c3)}.c4{background:var(--c4)}
+body{background:#fff;color:var(--ink);font-family:"Noto Sans JP","Hiragino Sans",sans-serif;font-weight:700;-webkit-text-size-adjust:100%}
+img{display:block;height:auto}
+i{font:500 1em/1 Jost,sans-serif}
+/* 寸法はページ幅に対する割合（cqw）。375pxのとき 1cqw=3.75px */
+.page{max-width:430px;margin:0 auto;container-type:inline-size}
+.hd{display:flex;justify-content:space-between;padding:5.6cqw 5.6cqw 5cqw;font:500 6.6cqw/1 Jost,sans-serif;letter-spacing:.04em}
+.stage{position:relative}
+.stage h1{display:flex;height:94cqw;font:500 41cqw/1 Jost,sans-serif}
+.stage span{width:25%;text-align:center;line-height:39cqw;padding-top:1cqw;display:flex;justify-content:center}
+.stage img{position:absolute;left:0;bottom:3cqw;width:100%}
+.ttl{display:flex;justify-content:space-between;align-items:flex-end;padding:7cqw 5.6cqw 0}
+.fuku{font-size:24.5cqw;white-space:nowrap;line-height:1;letter-spacing:.02em;margin-left:-1cqw}
+.set{font-size:6.4cqw;line-height:1;white-space:nowrap;padding-bottom:1.6cqw}
+.set i{font-size:19cqw;line-height:.8;margin-right:.5cqw}
+.items{padding:17cqw 0 0}
+.items h2{font-size:8.6cqw;line-height:1.2;padding:0 5.6cqw 5cqw}
+.items ol{list-style:none}
+.items li{display:flex;height:54cqw}
+.items li>*{width:50%}
+.items li.r{flex-direction:row-reverse}
+.items .ph{display:flex;justify-content:center;align-items:flex-end;overflow:hidden}
+.items .up .ph{align-items:flex-start}
+.items li.up{height:41cqw}
+.items li.up:last-child{height:49cqw}
+.items li p{display:flex;flex-direction:column;justify-content:center;padding-left:7cqw;font-size:6cqw;line-height:1.35}
+.items li p i{font-size:21cqw;line-height:.95;margin-left:-.6cqw;margin-bottom:1.5cqw}
+.items .wide{display:block;height:auto}
+.items .wide>*{width:100%}
+.items .wide .ph{position:relative;height:56cqw;justify-content:space-evenly}
+.items .wide b{position:absolute;top:0;bottom:0;left:0;width:50%}
+.items .wide b+b{left:50%}
+.items .wide img{position:relative}
+.items .wide p{flex-direction:row;justify-content:flex-start;align-items:center;gap:3cqw;padding:3.5cqw 5.6cqw 4.5cqw}
+.items .wide p i{margin:0}
