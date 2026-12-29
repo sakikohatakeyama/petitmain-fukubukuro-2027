@@ -35,4 +35,4 @@ for g,d in D.items():
 <section class="blk" id="set"><h2 class="hd"><span class="sc">5 items</span>セット内容</h2>{ph(g,384,(690 if b else 700),"トップスとアウター")}<div class="cap">{"".join(f"<span>{c}</span>" for c in cap)}</div><ol>{li(0)}{li(1)}{li(2)}</ol>
 <ul>{big(3,0)}{big(4,1)}</ul></section>
 <section class="sz blk" id="size"><h2 class="hd"><span class="sc">size</span>サイズ・素材</h2>{t}<p class="un">単位はcm。ナップサックは縦39×横35cmです。<br>{d["model"]}</p><div class="mt">{mt}</div></section>
-<section class="note blk" id="note"><h2>ご購入前にご確認ください</h2><div><p>・数量限定です。なくなり次第、販売を終了します。</p><p>・お客様のご都合による交換・返品は、原則としてお受けしていません。</p><p>・靴{"・ヘアアクセサリー" if not b else ""}など、写真の小物は含まれません。</p></div></section></main></body></html>''')
+<section class="note blk" id="note"><h2>ご購入前にご確認ください</h2><div><p>●数量限定です。なくなり次第、販売を終了します。</p><p>●お客様のご都合による交換・返品は、原則としてお受けしていません。</p><p>●靴{"・ヘアアクセサリー" if not b else ""}など、写真の小物は含まれません。</p></div></section></main></body></html>''')
